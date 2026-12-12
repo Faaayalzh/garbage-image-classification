@@ -1,0 +1,14 @@
+# Core
+tensorflow
+numpy
+pandas
+scikit-learn
+scikit-image
+pillow
+
+# Plots
+matplotlib
+seaborn
+
+# Dataset download
+kagglehub
