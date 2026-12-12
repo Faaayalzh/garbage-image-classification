@@ -73,5 +73,5 @@ Supervised by Dr. Tahani Alqurashi.
 ## References
 
 - S. Kunwar, "The Garbage Dataset (GD): A multi-class image benchmark for automated waste segregation," arXiv:2602.10500, 2026.
-- M. Sandler et al., "MobileNetV2: Inverted residuals and linear bottlenecks," CVPR, 2018.
-- N. Dalal and B. Triggs, "Histograms of oriented gradients for human detection," CVPR, 2005.
+-"DS3122: Data Modeling, lecture slides," College of Computing, Umm Al-Qura 
+University, Makkah, Saudi Arabia, [2026].  
